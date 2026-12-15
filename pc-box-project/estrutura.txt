@@ -1,0 +1,30 @@
+pc-box-project/
+├── index.html
+├── README.md
+├── css/
+│   ├── base.css         variáveis, reset, botão de mute
+│   ├── room.css         cena do computador
+│   ├── box.css          box, painéis, slots, party
+│   └── responsive.css   telemóvel + reduced-motion
+├── js/
+│   ├── audio.js         sons e mute
+│   ├── utils.js         helpers e estado
+│   ├── ui.js            renderização + PC.load()
+│   ├── controls.js      rato, teclado, filtro, boxes
+│   └── scenes.js        transição sala ↔ box
+├── data/
+│   └── mock-data.js     dados de teste (a substituir)
+└── assets/
+    ├── fonts/
+    ├── images/
+    └── sounds/
+
+Como abrir: basta abrir o index.html no browser, sem servidor. Usei scripts normais em vez de módulos ES porque os módulos não funcionam ao abrir o ficheiro diretamente.
+
+Ordem dos scripts: a ordem das tags <script> no index.html tem de se manter, porque os ficheiros partilham variáveis entre si.
+
+Dados reais: quando tiveres a base de dados, o sítio a mexer é data/. Cria lá o teu loader e troca a chamada PC.load(mock()) em js/scenes.js, na função start().
+
+Fonte: continua a vir do Google Fonts. Se quiseres que funcione offline, põe a fonte em assets/fonts/ e ligo-a com @font-face.
+
+Pastas vazias: assets/ já tem as subpastas fonts, images e sounds, com um README a explicar para que servem.

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PC de Armazenamento</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/room.css">
+<link rel="stylesheet" href="css/box.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<button class="mute" id="mute" aria-pressed="false" aria-label="Som ligado">♪</button>
+
+<main class="room" id="room">
+  <button class="term" id="term" aria-label="Ligar o PC"><span class="body"><span class="scr"></span><span class="keys"></span></span><span class="base"></span></button>
+  <div class="dialog">Há um PC aqui. Liga o <b>Sistema de Armazenamento</b>.<br>Prime Enter ou toca no computador <span class="caret">▼</span></div>
+</main>
+
+<div class="ui" id="ui" hidden>
+  <div class="pc"><div class="frame">
+
+    <aside class="col left">
+      <div class="panel info" style="display:flex;flex-direction:column">
+        <div class="ring" id="ring"></div>
+        <div class="bar nameplate"><span id="nm">—</span><span id="lv"></span></div>
+        <div class="bar lab">Nature</div><div class="val" id="nat"></div>
+        <div class="bar lab">Ability</div><div class="val" id="abi"></div>
+        <div class="bar lab">Moves</div><div class="val mv" id="mov"></div>
+      </div>
+    </aside>
+
+    <section class="col mid">
+      <div class="panel head">
+        <button class="arrow" id="prev" aria-label="Box anterior">◀</button>
+        <h1 id="boxname">Box 1</h1>
+        <button class="arrow" id="next" aria-label="Box seguinte">▶</button>
+      </div>
+      <div class="boxgrid" id="grid" role="grid" aria-label="Box"></div>
+      <div class="panel foot">
+        <button id="filterBtn" aria-label="Filtrar">▼ Filter</button>
+        <input id="filterIn" type="search" placeholder="Nome…" hidden aria-label="Filtrar por nome">
+        <button id="namesBtn" aria-label="Mostrar nomes" aria-pressed="false">▦</button>
+      </div>
+    </section>
+
+    <aside class="col right">
+      <div class="panel ptitle">Party</div>
+      <div class="panel party" id="party"></div>
+      <button class="back" id="back" aria-label="Voltar">↵</button>
+    </aside>
+
+  </div></div>
+</div>
+
+<script src="js/audio.js"></script>
+<script src="js/utils.js"></script>
+<script src="data/mock-data.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/controls.js"></script>
+<script src="js/scenes.js"></script>
+</body>
+</html>

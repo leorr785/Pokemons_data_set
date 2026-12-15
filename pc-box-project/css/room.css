@@ -1,0 +1,19 @@
+/* ---------- Cena 1: sala do PC ---------- */
+.room{position:relative;min-height:100vh;min-height:100dvh;display:grid;place-items:center;overflow:hidden;
+background:linear-gradient(#d9823a 0 52%,#b86a2c 52% 54%,#ecdcb4 54%)}
+.room::after{content:"";position:absolute;inset:54% 0 0;background:radial-gradient(circle,#d8c79a 0 28%,transparent 30%) 0 0/48px 48px;opacity:.8}
+.term{position:relative;z-index:1;width:132px;height:178px;margin-top:-8vh;transform-origin:50% 100%;
+filter:drop-shadow(0 10px 0 rgba(0,0,0,.18));transition:transform .15s steps(3)}
+.term:hover,.term:focus-visible{transform:scale(1.04)}
+.term .body{position:absolute;inset:0 0 34px;background:linear-gradient(90deg,#dedede,#bdbdbd 70%,#a5a5a5);border:5px solid #3a3a4a;border-radius:14px 14px 4px 4px}
+.term .scr{position:absolute;left:18px;right:18px;top:20px;height:62px;background:#8a9b5a;border:4px solid #4b4b5c;box-shadow:inset 0 0 0 3px #aebd7c}
+.term .keys{position:absolute;left:14px;right:14px;top:104px;height:34px;background:
+radial-gradient(circle,#555 0 2px,transparent 2.5px) 0 0/12px 11px;opacity:.85}
+.term .base{position:absolute;left:-4px;right:-4px;bottom:0;height:42px;background:#8d8d98;border:5px solid #3a3a4a;border-radius:6px}
+.booting .scr{animation:flick .6s steps(2) infinite}
+@keyframes flick{0%{background:#8a9b5a}50%{background:#e9ffb8;box-shadow:inset 0 0 14px #fff}}
+.dialog{position:absolute;z-index:2;left:50%;bottom:calc(5vh + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(560px,92vw);
+background:#f8f8f8;color:#303040;border:5px solid #404058;border-radius:8px;box-shadow:inset 0 0 0 3px #c0c0d0;padding:18px 20px;font-size:12px;line-height:1.9}
+.dialog b{font-weight:400;color:#d03030}
+.caret{display:inline-block;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
