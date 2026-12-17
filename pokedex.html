@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pokédex (PC) · PC Wiki</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/box.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<button class="mute" id="mute" aria-pressed="false" aria-label="Som">♪</button>
+<div class="ui open" id="ui">
+  <div class="pc"><div class="frame">
+
+    <aside class="col left">
+      <div class="panel info" style="display:flex;flex-direction:column">
+        <div class="ring" id="ring"></div>
+        <div id="info"></div>
+      </div>
+    </aside>
+
+    <section class="col mid">
+      <div class="panel head">
+        <button class="arrow" id="prev" aria-label="Box anterior">◀</button>
+        <h1 id="boxname">Box 1</h1>
+        <button class="arrow" id="next" aria-label="Box seguinte">▶</button>
+      </div>
+      <div class="boxgrid" id="grid" role="grid" aria-label="Box"></div>
+      <div class="panel foot">
+        <input id="filterIn" type="search" placeholder="Search name, #id, type…" aria-label="Pesquisar">
+        <button class="clr" id="clr" aria-label="Limpar pesquisa">✕</button>
+        <button id="namesBtn" aria-label="Mostrar nomes" aria-pressed="false">▦</button>
+      </div>
+    </section>
+
+    <aside class="col right">
+      <div class="panel ptitle">Party</div>
+      <div class="panel party" id="party"></div>
+      <div class="panel who" id="who"></div>
+      <button class="back" id="back" aria-label="Voltar à Home">↵</button>
+    </aside>
+
+  </div></div>
+</div>
+<script src="js/audio.js"></script>
+<script src="js/utils.js"></script>
+<script src="js/store.js"></script>
+<script src="js/common.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/controls.js"></script>
+</body>
+</html>
